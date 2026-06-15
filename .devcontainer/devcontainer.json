@@ -2,7 +2,7 @@
   "name": "ai-telegram-bot",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
   "features": {
-    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/node:2": {},
     "ghcr.io/warrenbuckley/codespace-features/sqlite:latest": {},
     "ghcr.io/prulloac/devcontainer-features/ollama:1": {
       "pull": "tinyllama"
